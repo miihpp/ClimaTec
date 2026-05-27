@@ -41,7 +41,7 @@ dependencies {
     implementation(libs.constraintlayout)
     implementation(libs.material)
     implementation("com.squareup.retrofit2:retrofit:3.0.0") /** Conecta a API ao HTML **/
-    implementation("com.squareup.retrofit2:converter-gson:3.0.0")
+    implementation("com.squareup.retrofit2:converter-gson:3.0.0") /** converte o gson**/
     implementation("com.google.android.gms:play-services-location:21.0.1") /** Dá acesso a localização da pessoa que acessa ao site **/
     testImplementation(libs.junit)
     androidTestImplementation(libs.espresso.core)
